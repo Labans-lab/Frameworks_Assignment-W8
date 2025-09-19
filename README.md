@@ -1,9 +1,9 @@
-# 📊 CORD-19 Dataset Analysis
+# CORD-19 Data Explorer 📊
 
 This project explores the **CORD-19 metadata.csv** dataset, which contains research papers related to COVID-19.  
 It demonstrates basic **data analysis, cleaning, visualization, and presentation** using Python and Streamlit.
 
----
+🔗 **Live App:** [Click here to view](https://your-username-frameworks-assignment-w8.streamlit.app)
 
 ## 🚀 Objectives
 - Load and explore a real-world dataset
@@ -11,8 +11,6 @@ It demonstrates basic **data analysis, cleaning, visualization, and presentation
 - Create visualizations with Matplotlib & Seaborn
 - Build a simple interactive Streamlit app
 - Present insights effectively
-
----
 
 ## 📂 Files in this Repo
 - `CORD19_Analysis.ipynb` → Jupyter Notebook with data exploration and visualization
