@@ -3,7 +3,7 @@
 This project explores the **CORD-19 metadata.csv** dataset, which contains research papers related to COVID-19.  
 It demonstrates basic **data analysis, cleaning, visualization, and presentation** using Python and Streamlit.
 
-🔗 **Live App:** [Click here to view](https://your-username-frameworks-assignment-w8.streamlit.app)
+🔗 **Live App:** [Click here to view](https://frameworksassignment-w8-kxigj7jjusf9tiiezhuzxv.streamlit.app/)
 
 ## 🚀 Objectives
 - Load and explore a real-world dataset
